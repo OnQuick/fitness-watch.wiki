@@ -56,10 +56,12 @@ Blob Storage Container (pliki JSON)
 
 ## Jak uruchomić infrastrukturę:
 
-1. Zainicjalizuj Terraform: terraform init
-2. Wygeneruj plan zmian: terraform plan
-3. Zastosuj konfigurację: terraform apply -auto-approve
-4. Skopiuj i użyj iot_hub_connection_string w kliencie (np. Python MQTT)
+1. Wrzuć pliki terraform do Azure Shell przy pomocy opcji Zarządzaj plikami
+2. Zainicjalizuj Terraform: terraform init
+3. Wygeneruj plan zmian: terraform plan
+4. Zastosuj konfigurację: terraform apply -auto-approve
+5. W service IoT HUB dodaj ręcznie urządzenie wybierając klucz symetryczny
+6. Skopiuj i użyj iot_hub_connection_string w kliencie (np. Python MQTT)
 
 **Wysyłanie danych:**
 
